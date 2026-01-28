@@ -46,3 +46,6 @@ app.*.map.json
 
 # Flutter SDK zip file
 flutter_*.zip
+
+# Flutter SDK directory (if embedded)
+flutter/
